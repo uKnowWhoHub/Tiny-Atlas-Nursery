@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#bfe7ff">
+    <meta name="description" content="Tiny Atlas Nursery — a fictional playful childcare website concept by uKnowWho Web Design.">
+    <meta property="og:title" content="Tiny Atlas Nursery">
+    <meta property="og:description" content="Small days. Big discoveries.">
+    <meta property="og:image" content="assets/og.png">
+    <title>Tiny Atlas Nursery | Small Days, Big Discoveries</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="concept-note">Fictional portfolio concept · Designed by <a href="https://www.uknowwhoweb.co.uk/">uKnowWho Web Design</a></div>
+    <header>
+      <a class="brand" href="#top" aria-label="Tiny Atlas home"><span class="brand-sun">✦</span><span>Tiny Atlas<small>NURSERY & PRESCHOOL</small></span></a>
+      <button class="menu-button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <a href="#why">Our approach</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#day">A typical day</a>
+        <a href="#families">For families</a>
+      </nav>
+      <a class="header-cta" href="#visit">Arrange a visit <span>↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">WORSLEY · AGES 6 MONTHS–5 YEARS</p>
+          <h1>Small days.<br><em>Big discoveries.</em></h1>
+          <p>A warm, curious nursery where children have time to play, people who know them well, and a whole little world to explore.</p>
+          <div class="hero-actions">
+            <a class="button coral" href="#visit">Come and look around</a>
+            <a class="simple-link" href="#why">What matters to us ↓</a>
+          </div>
+          <div class="availability"><span></span><p><b>September places</b><br>Limited availability in our toddler room</p></div>
+        </div>
+        <div class="playground" aria-label="Colourful illustration of hills, sun and a nursery">
+          <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+          <div class="big-sun"><span>hello!</span></div>
+          <div class="hill hill-back"></div><div class="hill hill-front"></div>
+          <div class="little-house"><div class="roof"></div><div class="window w1"></div><div class="window w2"></div><div class="door"></div></div>
+          <div class="tree t1"><i></i></div><div class="tree t2"><i></i></div>
+          <div class="path"></div>
+          <p>PLAY<br>LEARN<br>BELONG</p>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Nursery values">
+        <span>Kind hands</span><b>✦</b><span>Curious minds</span><b>✦</b><span>Muddy knees</span><b>✦</b><span>Big imaginations</span><b>✦</b>
+      </section>
+
+      <section class="why" id="why">
+        <div class="section-heading">
+          <p class="eyebrow">WHY TINY ATLAS?</p>
+          <h2>Growing up shouldn’t<br>feel rushed.</h2>
+          <p>We keep groups small, routines gentle and days full of real play. Children are noticed, listened to and encouraged to follow what fascinates them.</p>
+        </div>
+        <div class="values-grid">
+          <article class="value yellow"><span>01</span><div class="value-icon eye"><i></i></div><h3>Known, not numbered</h3><p>A consistent key person and a small-room approach mean every child is genuinely known.</p></article>
+          <article class="value blue"><span>02</span><div class="value-icon blocks"><i></i><i></i><i></i></div><h3>Play with purpose</h3><p>Open-ended materials, thoughtful spaces and adults who know when to join in—or step back.</p></article>
+          <article class="value pink"><span>03</span><div class="value-icon sprout"><i></i></div><h3>Outside every day</h3><p>Gardening, puddles, stories under trees and fresh air in every kind of weather.</p></article>
+        </div>
+      </section>
+
+      <section class="rooms" id="rooms">
+        <div class="rooms-copy">
+          <p class="eyebrow">ROOM TO GROW</p>
+          <h2>Right-sized spaces<br>for every stage.</h2>
+          <p>Choose an age group to see how the room, rhythm and support change as children grow.</p>
+          <div class="room-tabs" role="tablist" aria-label="Nursery rooms">
+            <button class="active" role="tab" aria-selected="true" data-room="nest">The Nest <span>6m–2y</span></button>
+            <button role="tab" aria-selected="false" data-room="meadow">The Meadow <span>2–3y</span></button>
+            <button role="tab" aria-selected="false" data-room="studio">The Studio <span>3–5y</span></button>
+          </div>
+        </div>
+        <div class="room-display">
+          <div class="room-scene nest">
+            <div class="room-shape shape-one"></div><div class="room-shape shape-two"></div><div class="room-shape shape-three"></div>
+          </div>
+          <p class="room-label">THE NEST</p>
+          <h3 id="room-title">Soft beginnings and familiar faces.</h3>
+          <p id="room-description">A calm, cosy room with sensory play, floor-level discovery and plenty of one-to-one care.</p>
+          <ul id="room-list"><li>Dedicated sleep space</li><li>Flexible home routines</li><li>1:3 adult-to-child ratio</li></ul>
+        </div>
+      </section>
+
+      <section class="day" id="day">
+        <div class="section-heading light">
+          <p class="eyebrow">A DAY AT TINY ATLAS</p>
+          <h2>Familiar rhythms.<br>Different adventures.</h2>
+          <p>Every day has a reassuring shape, with plenty of room for children’s ideas to take us somewhere unexpected.</p>
+        </div>
+        <div class="day-track">
+          <article><time>08:00</time><span class="dot coral-dot"></span><div><h3>Warm welcomes</h3><p>Breakfast, familiar faces and a gentle start.</p></div></article>
+          <article><time>09:30</time><span class="dot yellow-dot"></span><div><h3>Choose and explore</h3><p>Child-led play indoors and out.</p></div></article>
+          <article><time>11:45</time><span class="dot blue-dot"></span><div><h3>Lunch together</h3><p>Fresh food, conversation and independence.</p></div></article>
+          <article><time>13:00</time><span class="dot pink-dot"></span><div><h3>Rest or reset</h3><p>Sleep, stories and quieter spaces.</p></div></article>
+          <article><time>15:00</time><span class="dot green-dot"></span><div><h3>Afternoon adventures</h3><p>Projects, garden time and a shared snack.</p></div></article>
+        </div>
+      </section>
+
+      <section class="families" id="families">
+        <div class="family-art">
+          <div class="note-card"><span>“</span><p>Tell me and I forget.<br>Show me and I may remember.<br>Involve me and I learn.</p></div>
+          <div class="scribble">~~~~~~~</div>
+          <div class="paper-flower"></div>
+        </div>
+        <div class="family-copy">
+          <p class="eyebrow">FOR FAMILIES</p>
+          <h2>You’re part of<br>the team too.</h2>
+          <p>Settling in is unhurried. Updates are meaningful. Questions are always welcome. We want you to understand your child’s day—not just receive a list of activities.</p>
+          <ul>
+            <li><span>01</span>Home visits before starting</li>
+            <li><span>02</span>Daily handovers with a familiar adult</li>
+            <li><span>03</span>Regular learning stories and reviews</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="fees">
+        <div><p class="eyebrow">SIMPLE, OPEN FEES</p><h2>Everything children<br>need is included.</h2></div>
+        <div class="fee-card"><p>FULL DAY · 08:00–18:00</p><strong>£76</strong><span>Meals, snacks, nappies, wipes and activities included.</span></div>
+        <div class="fee-card"><p>SCHOOL DAY · 09:00–15:30</p><strong>£52</strong><span>Meals, snacks and activities included.</span></div>
+      </section>
+
+      <section class="visit" id="visit">
+        <div>
+          <p class="eyebrow">COME AND MEET US</p>
+          <h2>The best way to know<br>is to step inside.</h2>
+          <p>Choose a preferred day and we will arrange a relaxed visit while the nursery is in full swing.</p>
+        </div>
+        <form id="visit-form">
+          <label>Your name<input name="name" required autocomplete="name" placeholder="Parent or carer name"></label>
+          <label>Email<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label>
+          <label>Your child’s age<select name="age"><option>Under 1</option><option>1–2 years</option><option>2–3 years</option><option>3–5 years</option></select></label>
+          <label>Preferred day<select name="day"><option>Tuesday morning</option><option>Wednesday afternoon</option><option>Thursday morning</option></select></label>
+          <button type="submit">Arrange our visit <span>→</span></button>
+          <p id="form-note">Demo form — no details will be sent.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#top"><span class="brand-sun">✦</span><span>Tiny Atlas<small>NURSERY & PRESCHOOL</small></span></a>
+      <p>Independent fictional concept created by <a href="https://www.uknowwhoweb.co.uk/">uKnowWho Web Design</a>.</p>
+      <a href="#top">Up we go ↑</a>
+    </footer>
+  </body>
+</html>
